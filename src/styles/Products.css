@@ -1,0 +1,58 @@
+.products-container {
+  padding: 20px;
+}
+
+.search-box {
+  padding: 10px;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+/* GRID FIX */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD FIX */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE FIX (MOST IMPORTANT) */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;   /* makes all images same size */
+  border-radius: 10px;
+}
+
+/* TEXT */
+.card h3 {
+  margin: 10px 0;
+}
+
+/* BUTTON */
+.card button {
+  background: black;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.card button:hover {
+  background: #333;
+}

@@ -1,0 +1,13 @@
+.auth {
+  padding: 20px;
+}
+
+.auth input {
+  padding: 10px;
+  margin: 10px 0;
+  width: 250px;
+}
+
+.auth button {
+  padding: 10px;
+}
